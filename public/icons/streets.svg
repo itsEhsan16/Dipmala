@@ -1,0 +1,42 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1100" height="380" viewBox="0 0 1100 380" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Streets" clip-path="url(#clip0_0_99)">
+<path id="Vector" d="M1100 0H0V380H1100V0Z" fill="#E9E5DE"/>
+<path id="Vector_2" d="M180 -20L-45 400" stroke-width="1.4" stroke="#D3CDC4"/>
+<path id="Vector_3" d="M295 -20L70 400" stroke-width="6" stroke="#F7F5F1"/>
+<path id="Vector_4" d="M410 -20L185 400" stroke-width="1.4" stroke="#D3CDC4"/>
+<path id="Vector_5" d="M525 -20L300 400" stroke-width="1.4" stroke="#D3CDC4"/>
+<path id="Vector_6" d="M640 -20L415 400" stroke-width="1.4" stroke="#D3CDC4"/>
+<path id="Vector_7" d="M755 -20L530 400" stroke-width="6" stroke="#F7F5F1"/>
+<path id="Vector_8" d="M870 -20L645 400" stroke-width="1.4" stroke="#D3CDC4"/>
+<path id="Vector_9" d="M985 -20L760 400" stroke-width="1.4" stroke="#D3CDC4"/>
+<path id="Vector_10" d="M1100 -20L875 400" stroke-width="1.4" stroke="#D3CDC4"/>
+<path id="Vector_11" d="M1215 -20L990 400" stroke-width="6" stroke="#F7F5F1"/>
+<path id="Vector_12" d="M1330 -20L1105 400" stroke-width="1.4" stroke="#D3CDC4"/>
+<path id="Vector_13" d="M1445 -20L1220 400" stroke-width="1.4" stroke="#D3CDC4"/>
+<path id="Vector_14" d="M1560 -20L1335 400" stroke-width="1.4" stroke="#D3CDC4"/>
+<path id="Vector_15" d="M0 -560L1100 30" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_16" d="M0 -502L1100 88" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_17" d="M0 -444L1100 146" stroke-width="5" stroke="#F7F5F1"/>
+<path id="Vector_18" d="M0 -386L1100 204" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_19" d="M0 -328L1100 262" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_20" d="M0 -270L1100 320" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_21" d="M0 -212L1100 378" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_22" d="M0 -154L1100 436" stroke-width="5" stroke="#F7F5F1"/>
+<path id="Vector_23" d="M0 -96L1100 494" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_24" d="M0 -38L1100 552" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_25" d="M0 20L1100 610" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_26" d="M0 78L1100 668" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_27" d="M0 136L1100 726" stroke-width="5" stroke="#F7F5F1"/>
+<path id="Vector_28" d="M0 194L1100 784" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_29" d="M0 252L1100 842" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_30" d="M0 310L1100 900" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_31" d="M0 368L1100 958" stroke-width="1.2" stroke="#D3CDC4"/>
+<path id="Vector_32" d="M120 70L1100 -40" stroke-width="7" stroke="#F7F5F1"/>
+<path id="Vector_33" d="M0 0H205L170 120L150 250L128 380H0V0Z" fill="#D6D0C6"/>
+</g>
+<defs>
+<clipPath id="clip0_0_99">
+<rect width="1100" height="380" fill="white"/>
+</clipPath>
+</defs>
+</svg>
