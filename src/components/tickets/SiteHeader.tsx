@@ -6,7 +6,7 @@ import { useState } from "react";
 import { navLeft } from "@/data/event";
 
 const navText =
-  "font-display text-[23.5px] leading-none text-white whitespace-nowrap [text-shadow:0_1px_8px_rgba(0,0,0,0.3)]";
+  "font-display text-[clamp(17px,1.63vw,23.5px)] leading-none text-white whitespace-nowrap [text-shadow:0_1px_8px_rgba(0,0,0,0.3)]";
 
 /** Overlay navigation that sits on top of the hero image. */
 export default function SiteHeader() {
@@ -17,9 +17,9 @@ export default function SiteHeader() {
       {/* Desktop */}
       <nav
         aria-label="Main"
-        className="hidden items-center justify-between pl-[48px] pr-[48px] pt-[24px] lg:flex"
+        className="hidden items-center justify-between px-[clamp(24px,3.33vw,48px)] pt-[24px] lg:flex"
       >
-        <ul className="flex items-center gap-[clamp(20px,2.9vw,42px)]">
+        <ul className="flex items-center gap-[clamp(16px,2.9vw,42px)]">
           <li>
             <button type="button" className={`${navText} flex items-center gap-[7.6px]`}>
               COLLECTIONS
@@ -40,7 +40,7 @@ export default function SiteHeader() {
             </li>
           ))}
         </ul>
-        <ul className="flex items-center gap-[clamp(20px,2.9vw,42px)] pb-[8px]">
+        <ul className="flex items-center gap-[clamp(16px,2.9vw,42px)] pb-[8px]">
           <li>
             <button type="button" className={navText}>SEARCH</button>
           </li>

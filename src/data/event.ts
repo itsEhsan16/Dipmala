@@ -15,8 +15,9 @@ export const event = {
   collectionLine: "DIPMALA · Fall / Winter 2027",
   /** Show start, New York time (EST, UTC-5). */
   startsAt: "2027-02-14T17:00:00-05:00",
-  dateShort: "14.02.2027",
-  dateLong: "Sunday, 14 February 2027",
+  // US date order (month, day, year).
+  dateShort: "02.14.2027",
+  dateLong: "Sunday, February 14, 2027",
   showTime: "5:00 PM",
   venue: {
     name: "Sony Hall",
@@ -96,21 +97,21 @@ export const faqs = [
 // PLACEHOLDER rows from the design until the client confirms other shows.
 export const moreShows = [
   {
-    date: "14 DEC",
+    date: "DEC 14",
     title: "Fall / Winter Runway Presentation",
     detail: "Venue name, Mumbai · 7:00 PM",
     price: "FROM ₹2,500",
     image: "/images/tickets/show-1.png",
   },
   {
-    date: "21 JAN",
+    date: "JAN 21",
     title: "The Atelier Trunk Show",
     detail: "Venue name, New Delhi · 11:00 AM",
     price: "FREE ENTRY",
     image: "/images/tickets/show-2.png",
   },
   {
-    date: "08 FEB",
+    date: "FEB 8",
     title: "Threads of Light — Exhibition",
     detail: "Venue name, Jaipur · 6:30 PM",
     price: "FROM ₹1,500",
