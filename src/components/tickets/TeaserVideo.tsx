@@ -13,7 +13,9 @@ export const TEASER_ID = "teaser";
  * Vertical (9:16) teaser film: muted, looping, no controls.
  * As the section scrolls in, the film emerges from a small rounded card and
  * grows to its full size (scrubbed to the scroll position with GSAP).
- * - Mobile: fills the screen with a small page-coloured border all round.
+ * The whole frame is always visible (never cropped):
+ * - Mobile: full width with a small page-coloured border, height from 9:16
+ *   (capped so it still fits on screen).
  * - Tablet / laptop: full screen height at its natural width, centred.
  */
 export default function TeaserVideo() {
@@ -48,7 +50,9 @@ export default function TeaserVideo() {
           scrollTrigger: {
             trigger: sectionRef.current,
             start: "top bottom",
-            end: "top top",
+            // Fully grown once the film is centred on screen. On tablet and
+            // laptop the section is one screen tall, so this is "top top".
+            end: "center center",
             scrub: 0.6,
           },
         });
@@ -80,11 +84,11 @@ export default function TeaserVideo() {
       ref={sectionRef}
       id={TEASER_ID}
       aria-label="DIPMALA NYFW teaser"
-      className="flex h-[100svh] w-full items-center justify-center overflow-hidden bg-page p-3 sm:p-4 md:p-0"
+      className="flex w-full items-center justify-center overflow-hidden bg-page p-3 sm:p-4 md:h-[100svh] md:p-0"
     >
       <div
         ref={frameRef}
-        className="h-full w-full overflow-hidden will-change-transform md:aspect-[9/16] md:w-auto"
+        className="aspect-[9/16] w-[min(100%,calc((100svh-1.5rem)*9/16))] overflow-hidden will-change-transform sm:w-[min(100%,calc((100svh-2rem)*9/16))] md:h-full md:w-auto"
       >
         <video
           ref={videoRef}
