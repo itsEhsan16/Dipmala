@@ -7,12 +7,12 @@ export const RUNWAY_URL =
 
 export const event = {
   eyebrow: "RUNWAY 7 · SONY HALL",
-  titleLines: ["SUMMER", "2027"],
+  titleLines: ["SPRING /", "SUMMER 2027"],
   subtitle: "DIPMALA at New York Fashion Week",
-  season: "Summer 2027",
-  // No collection name yet. Replace with e.g. "<Collection name>, Summer 2027"
+  season: "Spring / Summer 2027",
+  // No collection name yet. Replace with e.g. "<Collection name>, Spring / Summer 2027"
   // once the client confirms it.
-  collectionLine: "DIPMALA · Summer 2027",
+  collectionLine: "DIPMALA · Spring / Summer 2027",
   /** Show start, New York time (EST, UTC-5). */
   startsAt: "2027-02-14T17:00:00-05:00",
   // US date order (month, day, year).
@@ -98,7 +98,7 @@ export const faqs = [
 export const moreShows = [
   {
     date: "DEC 14",
-    title: "Summer Runway Presentation",
+    title: "Spring / Summer Runway Presentation",
     detail: "Venue name, Mumbai · 7:00 PM",
     price: "FROM ₹2,500",
     image: "/images/tickets/show-1.png",
