@@ -2,6 +2,9 @@ import Image from "next/image";
 import { event, schedule } from "@/data/event";
 import { withNums } from "./Num";
 
+// Times are not confirmed yet; set to true to show them again.
+const SHOW_TIMES = false;
+
 export default function EveningSection() {
   return (
     <section aria-labelledby="evening-title" className="grid w-full lg:min-h-[624px] lg:grid-cols-[686fr_754fr]">
@@ -18,7 +21,9 @@ export default function EveningSection() {
               <span aria-hidden className="w-[23px] text-[clamp(22px,1.95vw,28px)] font-light">
                 +
               </span>
-              <span className="w-[clamp(110px,9.7vw,140px)] font-display text-[clamp(26px,2.3vw,33px)]">{withNums(row.time)}</span>
+              {SHOW_TIMES && (
+                <span className="w-[clamp(110px,9.7vw,140px)] font-display text-[clamp(26px,2.3vw,33px)]">{withNums(row.time)}</span>
+              )}
               <span className="text-[clamp(20px,1.95vw,28px)] font-light">{row.event}</span>
             </li>
           ))}
