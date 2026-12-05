@@ -58,7 +58,7 @@ export default function SiteHeader() {
             .map((item) => (
               <li key={item}>
                 <Link
-                  href={item === "SHOWS" ? "/tickets" : "#"}
+                  href={item === "SHOWS" ? "/shows" : "#"}
                   aria-current={item === "SHOWS" ? "page" : undefined}
                   className={`${navText} relative block pb-[8px] after:absolute after:bottom-0 after:left-0 after:h-[1.5px] after:bg-white after:transition-[width] after:duration-300 ${
                     item === "SHOWS"
@@ -100,7 +100,7 @@ export default function SiteHeader() {
         <Logo className="w-[150px] sm:w-[170px]" />
         {SHOWS_ONLY ? (
           <Link
-            href="/tickets"
+            href="/shows"
             aria-current="page"
             className="font-display text-[18px] text-white underline underline-offset-8"
           >
@@ -132,7 +132,7 @@ export default function SiteHeader() {
           {["COLLECTIONS", ...navLeft, "SEARCH", "ACCOUNT"].map((item) => (
             <li key={item}>
               <Link
-                href={item === "SHOWS" ? "/tickets" : "#"}
+                href={item === "SHOWS" ? "/shows" : "#"}
                 onClick={() => setOpen(false)}
                 className={`font-display text-[22px] text-white ${item === "SHOWS" ? "underline underline-offset-8" : ""}`}
               >

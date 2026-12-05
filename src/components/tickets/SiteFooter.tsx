@@ -84,7 +84,7 @@ export default function SiteFooter() {
             </li>)}
             {navLeft.filter((item) => !SHOWS_ONLY || item === "SHOWS").map((item) => (
               <li key={item}>
-                <Link href={item === "SHOWS" ? "/tickets" : "#"} className="font-display text-[19.5px] text-ink">
+                <Link href={item === "SHOWS" ? "/shows" : "#"} className="font-display text-[19.5px] text-ink">
                   {item}
                 </Link>
               </li>

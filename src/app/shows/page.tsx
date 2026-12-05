@@ -15,7 +15,7 @@ import { event } from "@/data/event";
 const SHOW_MORE_SHOWS = false;
 
 export const metadata: Metadata = {
-  title: "Tickets — DIPMALA at New York Fashion Week",
+  title: "Shows — DIPMALA at New York Fashion Week",
   description: `${event.subtitle}. ${event.dateLong}, ${event.showTime} at ${event.venue.name}, ${event.venue.city}. Book on Runway.`,
 };
 

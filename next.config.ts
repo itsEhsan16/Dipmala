@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // The show page used to live at /tickets; keep old links working.
+  async redirects() {
+    return [{ source: "/tickets", destination: "/shows", permanent: true }];
+  },
 };
 
 export default nextConfig;
