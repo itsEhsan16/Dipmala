@@ -11,6 +11,22 @@ const SHOWS_ONLY = true;
 const navText =
   "font-display text-[clamp(17px,1.63vw,23.5px)] leading-none text-white whitespace-nowrap [text-shadow:0_1px_8px_rgba(0,0,0,0.3)]";
 
+/** The DIPMALA wordmark (white, for use over the hero photo). */
+function Logo({ className }: { className: string }) {
+  return (
+    <Link href="/" aria-label="DIPMALA home" className="block shrink-0">
+      <Image
+        src="/brand/dipmala-logo-white.svg"
+        alt="DIPMALA"
+        width={1725}
+        height={184}
+        priority
+        className={`h-auto drop-shadow-[0_1px_8px_rgba(0,0,0,0.3)] ${className}`}
+      />
+    </Link>
+  );
+}
+
 /** Overlay navigation that sits on top of the hero image. */
 export default function SiteHeader() {
   const [open, setOpen] = useState(false);
@@ -22,6 +38,7 @@ export default function SiteHeader() {
         aria-label="Main"
         className="hidden items-center justify-between px-[clamp(24px,3.33vw,48px)] pt-[24px] lg:flex"
       >
+        {SHOWS_ONLY && <Logo className="w-[clamp(170px,14vw,230px)]" />}
         <ul className="flex items-center gap-[clamp(16px,2.9vw,42px)]">
           {!SHOWS_ONLY && (
             <li>
@@ -83,12 +100,7 @@ export default function SiteHeader() {
 
       {/* Mobile / tablet */}
       <div className="flex items-center justify-between px-4 pt-5 sm:px-8 lg:hidden">
-        <Link
-          href="/"
-          className="font-display text-[28px] leading-none tracking-[2px] text-white"
-        >
-          DIPMALA
-        </Link>
+        <Logo className="w-[150px] sm:w-[170px]" />
         {SHOWS_ONLY ? (
           <Link
             href="/tickets"

@@ -67,8 +67,10 @@ export default function SiteFooter() {
 
       <div className="flex min-h-[76.4px] flex-col justify-between gap-4 bg-panel px-4 py-[10px] sm:px-8 lg:flex-row lg:items-start lg:pl-[56px] lg:pr-[48px]">
         <div>
-          <p className="font-display text-[30.2px] leading-none text-ink">DIPMALA ©</p>
-          <p className="mt-[8px] text-[14px] text-muted">© 2026 Dipmala. All rights reserved.</p>
+          <Link href="/" aria-label="DIPMALA home" className="inline-block pt-[6px]">
+            <Image src="/brand/dipmala-logo.svg" alt="DIPMALA" width={1725} height={184} className="h-auto w-[190px]" />
+          </Link>
+          <p className="mt-[12px] text-[14px] text-muted">© 2026 Dipmala. All rights reserved.</p>
         </div>
         <nav aria-label="Footer" className="lg:pt-[6px]">
           <ul className="flex flex-wrap items-center gap-x-[38.2px] gap-y-2">
