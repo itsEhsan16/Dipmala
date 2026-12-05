@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
-import { footerColumns, navLeft } from "@/data/event";
+import { footerColumns, navLeft, SHOWS_ONLY } from "@/data/event";
 
 export default function SiteFooter() {
   const [joined, setJoined] = useState(false);
@@ -42,6 +42,7 @@ export default function SiteFooter() {
           )}
         </div>
 
+        {!SHOWS_ONLY && (
         <div className="grid grid-cols-2 gap-8 pt-[9px] sm:grid-cols-4 sm:gap-0">
           {footerColumns.map((col, i) => (
             <div
@@ -63,6 +64,7 @@ export default function SiteFooter() {
             </div>
           ))}
         </div>
+        )}
       </div>
 
       <div className="flex min-h-[76.4px] flex-col justify-between gap-4 bg-panel px-4 py-[10px] sm:px-8 lg:flex-row lg:items-start lg:pl-[56px] lg:pr-[48px]">
@@ -74,13 +76,13 @@ export default function SiteFooter() {
         </div>
         <nav aria-label="Footer" className="lg:pt-[6px]">
           <ul className="flex flex-wrap items-center gap-x-[38.2px] gap-y-2">
-            <li>
+            {!SHOWS_ONLY && (<li>
               <a href="#" className="flex items-center gap-[7.6px] font-display text-[19.5px] text-ink">
                 COLLECTIONS
                 <Image src="/icons/chevron-down.svg" alt="" width={11} height={11} />
               </a>
-            </li>
-            {navLeft.map((item) => (
+            </li>)}
+            {navLeft.filter((item) => !SHOWS_ONLY || item === "SHOWS").map((item) => (
               <li key={item}>
                 <Link href={item === "SHOWS" ? "/tickets" : "#"} className="font-display text-[19.5px] text-ink">
                   {item}

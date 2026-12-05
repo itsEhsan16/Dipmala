@@ -3,10 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import { navLeft } from "@/data/event";
-
-// For now only SHOWS is live; flip to false to bring back the full menu.
-const SHOWS_ONLY = true;
+import { navLeft, SHOWS_ONLY } from "@/data/event";
 
 const navText =
   "font-display text-[clamp(17px,1.63vw,23.5px)] leading-none text-white whitespace-nowrap [text-shadow:0_1px_8px_rgba(0,0,0,0.3)]";

@@ -119,6 +119,10 @@ export const moreShows = [
   },
 ];
 
+// For now only SHOWS is live in the header and footer menus; set to false to
+// bring back the full menu.
+export const SHOWS_ONLY = true;
+
 export const navLeft = ["NEW IN", "OUR STORY", "SHOWS", "JOURNAL"];
 
 export const footerColumns = [
