@@ -5,6 +5,9 @@
 export const RUNWAY_URL =
   "https://runway7tickets.com/new-york-fashion-week-february-14th-5pm/?utm_id=DIPMALA&utm_source=tickets_designers&utm_medium=DIPMALA&utm_campaign=DIPMALA&utm_content=DIPMALA";
 
+// Official NYFW hotel, booked through Runway 7.
+export const HOTEL_URL = "https://runway7tickets.com/new-york-fashion-week-hotel/";
+
 export const event = {
   eyebrow: "RUNWAY 7 · SONY HALL",
   titleLines: ["SPRING /", "SUMMER 2027"],
@@ -29,36 +32,27 @@ export const event = {
   },
 };
 
-export type Tier = {
-  name: string;
-  note?: string;
-  description: string;
-  limited?: boolean;
+// One ticket card; ticket types and prices are chosen on Runway.
+export const ticket = {
+  eyebrow: "RUNWAY SHOW",
+  name: "DIPMALA at NYFW",
+  description: `${event.season} at ${event.venue.name}, ${event.venue.city}. ${event.dateLong}, ${event.showTime}.`,
 };
 
-export const tiers: Tier[] = [
-  {
-    name: "GENERAL ADMISSION",
-    note: "STANDING",
-    description: "Standing room only, with a view of the runway.",
-  },
-  {
-    name: "RESERVED SEATING",
-    note: "ROWS 1–6",
-    description: "A reserved seat in rows 1 to 6, left or right of the runway.",
-  },
-  {
-    name: "VIP TABLE",
-    description: "A reserved VIP table beside the runway, left or right.",
-    limited: true,
-  },
-];
+// Hotel stay, from the Runway 7 hotel page (rates there are live).
+export const hotel = {
+  eyebrow: "STAY",
+  name: "Paramount Times Square",
+  description:
+    "The official New York Fashion Week hotel, in the same building as Sony Hall. Rooms are booked through Runway 7.",
+  priceNote: "ROOMS FROM $250 / NIGHT",
+};
 
 export const ticketsNote =
   "Tickets are sold and fulfilled by Runway. You will be redirected to complete your booking.";
 
 export const feesNote =
-  "Prices are shown on Runway. 8.875% tax and a $10 processing fee are added at checkout. All ticket sales are final.";
+  "Ticket prices are shown on Runway. 8.875% tax and a $10 processing fee are added at checkout. All ticket sales are final.";
 
 export const schedule = [
   { time: "4:30 PM", event: "Doors & reception" }, // PLACEHOLDER
